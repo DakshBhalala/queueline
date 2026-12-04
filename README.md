@@ -46,3 +46,9 @@ Measured via `benchmarks/bench_queueline.py` on Windows 11 x86_64, CPython 3.14.
 - Task arguments, keyword arguments, and return values must be JSON-serializable (`SerializationError` on non-JSON objects); no `pickle` codec, workflows/chains, or periodic cron scheduler.
 - Supports `sqlite:///` (single-node embedded WAL database) and `redis://` (standard Redis commands without Lua scripts); no RabbitMQ/AMQP or Redis Cluster support.
 - Per-task timeouts (`JobTimeoutError`) apply cooperatively around sync calls and `asyncio` coroutines via Tokio timers without forcefully terminating native OS threads stuck in C extensions.
+
+## Related
+
+- [figline](https://github.com/DakshBhalala/figline) - 2D scientific plotting library backed by `tiny-skia`, `parley`, and `krilla`
+- [pdfline](https://github.com/DakshBhalala/pdfline) - Programmatic PDF builder backed by `parley` and `krilla`
+- [sshline](https://github.com/DakshBhalala/sshline) - Synchronous and `asyncio` SSHv2 and SFTP client backed by `russh`
